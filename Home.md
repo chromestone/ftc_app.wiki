@@ -4,4 +4,6 @@ Useful links:
 
 https://github.com/chromestone/ftc_app/tree/master/TeamCode/src/main/java/org/firstinspires/ftc/teamcode
 
-Links to YouTube tutorials I made:
+The link to the YouTube tutorial I made:
+
+https://youtu.be/jB1PjZAb4PA
